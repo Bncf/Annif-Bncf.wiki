@@ -1,9 +1,3 @@
-<a href="https://www.annif.org/">Annif</a> è un software sviluppato dalla Biblioteca Nazionale di Finlandia per l'indicizzazione semantica automatica di testi.
-<br>Annif permette di addestrare algoritmi di Machine Learning e Intelligenza Artificiale a suggerire termini di soggetto espressi secondo un vocabolario controllato: basandosi sui modelli impiegati per l’addestramento, gli algoritmi eseguono una ricerca tra i casi ritenuti semanticamente simili e suggeriscono un risultato analogo a quello attribuito da agente umano. Per il loro addestramento gli algoritmi necessitano di grandi quantità di dati, in questo caso di una gran quantità di testi classificati per mezzo di un linguaggio formale, oltre al vocabolario utilizzato per l’individuazione dei soggetti. 
-<br>L’addestramento di Annif è stato già eseguito per le lingue finlandese, svedese, inglese, tedesco e olandese.
-<br>Gli obiettivi del progetto Annif-BNCF condotto, a partire dal 2022, dalla <a href="https://www.bncf.firenze.sbn.it/">Biblioteca Nazionale Centrale di Firenze</a>, sono stati quello di comprendere il funzionamento degli algoritmi supportati da Annif, grazie ad una sorta di pre-training di Annif, per valutare quali restituiscano i risultati considerati più vicini ai risultati attesi per i testi in lingua italiana e quello di mettere a disposizione un’interfaccia utente prototipale tramite web browser ed API.
-<br>La sperimentazione è stata condotta da <a href="https://github.com/logo94">Lorenzo Gobbo</a>.
-
 Per l’addestramento degli algoritmi sono stati scelti il <a href="https://thes.bncf.firenze.sbn.it/">Thesaurus del Nuovo soggettario di Firenze</a> come vocabolario di riferimento e un corpus di documenti formato dai titoli e relativi soggetti estratti dal catalogo della Bibliografia Nazionale Italiana (2018-2022). 
 Per favorire la comprensione del funzionamento di Annif, la sua scalabilità e per valutare l’adeguatezza del corpus utilizzato per l’addestramento degli algoritmi, la sperimentazione è stata suddivisa in quattro fasi, distinte sulla base del materiale utilizzato per l’addestramento:
 <ul>
@@ -25,4 +19,4 @@ Per favorire la comprensione del funzionamento di Annif, la sua scalabilità e p
 
 <strong>L'interfaccia web di Anni-BNCF è disponibile all'indirizzo http://annif.bncf.firenze.sbn.it/</strong>
 
-<br>Per informazioni è possibile contattare la responsabile del progetto <a href="https://github.com/chiarastorti85">Chiara Storti</a>.Welcome to the Annif-Bncf wiki!
+
