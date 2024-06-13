@@ -21,7 +21,7 @@ Per favorire la comprensione del funzionamento di Annif, la sua scalabilità e p
   
 <br>L’utilizzo di corpora di grandezza diversa è stato utile per comprendere come il numero di documenti influisca sul risultato finale e per poter quantificare e calcolare il potenziale di miglioramento dei singoli algoritmi. 
 
-<strong>Su questa pagina sono disponibili tutti i corpora di dati utilizzati per l'addestramento e i risultati delle diverse fasi sperimentali.</strong>
+<strong>Nella <a href="https://github.com/Bncf/Annif-Bncf">pagina di progetto</a> sono disponibili tutti i corpora di dati utilizzati per l'addestramento e i risultati delle diverse fasi sperimentali.</strong>
 
 <strong>L'interfaccia web di Anni-BNCF è disponibile all'indirizzo http://annif.bncf.firenze.sbn.it/</strong>
 
