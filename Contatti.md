@@ -1,1 +1,0 @@
-Per informazioni è possibile contattare la responsabile del progetto <a href="https://github.com/chiarastorti85">Chiara Storti</a>.
